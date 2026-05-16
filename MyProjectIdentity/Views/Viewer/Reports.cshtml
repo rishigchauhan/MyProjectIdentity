@@ -1,0 +1,29 @@
+@{
+    ViewData["Title"] = "Reports";
+}
+
+<h1>Reports</h1>
+<p class="text-muted">Accessible by: <span class="badge bg-secondary">All Authenticated Users</span></p>
+
+<div class="alert alert-info">
+    <h4>Reports Dashboard</h4>
+    <p>This page is accessible to any logged-in user regardless of their role.</p>
+</div>
+
+<div class="card">
+    <div class="card-header">Your Info</div>
+    <div class="card-body">
+        <p><strong>Username:</strong> @User.Identity?.Name</p>
+        <p><strong>Is Authenticated:</strong> @User.Identity?.IsAuthenticated</p>
+        <p><strong>Roles:</strong></p>
+        <ul>
+            @foreach (var role in new[] { "Admin", "Manager", "Editor", "Viewer" })
+            {
+                if (User.IsInRole(role))
+                {
+                    <li><span class="badge bg-success">@role</span></li>
+                }
+            }
+        </ul>
+    </div>
+</div>

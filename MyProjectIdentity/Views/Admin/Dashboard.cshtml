@@ -1,0 +1,39 @@
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container">
+    <h1><i class="bi bi-shield-lock"></i> Admin Dashboard</h1>
+    <div class="alert alert-success">
+        <strong>Welcome, Admin!</strong> You have full access to the system.
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card text-bg-primary mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">User Management</h5>
+                    <p class="card-text">Manage all users and their roles.</p>
+                    <a asp-controller="Manager" asp-action="Users" class="btn btn-light">View Users</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-bg-info mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Content Management</h5>
+                    <p class="card-text">Edit and manage content.</p>
+                    <a asp-controller="Editor" asp-action="Content" class="btn btn-light">Go to Editor</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-bg-secondary mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Reports</h5>
+                    <p class="card-text">View system reports.</p>
+                    <a asp-controller="Viewer" asp-action="Reports" class="btn btn-light">View Reports</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Content Editor";
+}
+
+<h1>Content Editor</h1>
+<p class="text-muted">Accessible by: <span class="badge bg-primary">Admin</span> <span class="badge bg-warning text-dark">Manager</span> <span class="badge bg-success">Editor</span></p>
+
+<div class="alert alert-info">
+    <h4>Welcome to the Content Editor!</h4>
+    <p>This page demonstrates that users with the <strong>Editor</strong> role (and above) can access this area.</p>
+</div>
+
+<div class="card">
+    <div class="card-header">Sample Content</div>
+    <div class="card-body">
+        <p>You are logged in as: <strong>@User.Identity?.Name</strong></p>
+        <p>This is where editors would manage content in a real application.</p>
+    </div>
+</div>
